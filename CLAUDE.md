@@ -45,10 +45,17 @@ saude-da-mulher, vacinacao.
 ## Modelo de ficha
 Cada ficha deve conter, nesta ordem:
 - Título, módulo, status, última revisão
+- "⚡ Na prática (em 1 minuto)": 6 a 8 frases curtas e diretas, cada uma com referência,
+  resumindo o que fazer no dia a dia. Sem informação nova, só o que já está na ficha.
 - Resumo (3 a 5 linhas)
 - O que fazer (passo a passo / checklist)
 - Pontos de atenção e quando encaminhar
 - Referências (com link e página)
+
+Seções recolhíveis (`<details><summary>`):
+- Toda caixa de "Fontes divergentes" fica dentro de uma seção recolhível.
+- Blocos baseados em protocolo de BH também ficam recolhíveis, mas o aviso
+  "⚠️ A CONFIRMAR – verificar protocolo municipal de Jaboticatubas" fica sempre visível, fora da seção.
 
 ## Site (fase futura)
 - Um site único com menu por módulo, busca e o aviso no topo:
