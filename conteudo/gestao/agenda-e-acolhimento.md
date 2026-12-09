@@ -106,6 +106,26 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
   - encaminhamento a outro ponto de atenção da RAS, mediante contato prévio e respeitando o protocolo aplicável;
   - orientação sobre territorialização e fluxos da RAS, indicando o serviço que deve ser procurado, quando a classificação não exigir atendimento no momento.
 
+#### Classificação de risco não é porta de entrada na APS (COFEN, 2024)
+- [ ] Lembrar que "o acolhimento não pode ser considerado sinônimo de classificação de risco" [7, item II, f].
+- [ ] Acolher e escutar **todo** usuário: "todo usuário da APS deve ter sua demanda acolhida e ouvida com escuta qualificada, independentemente da área de abrangência ou limitação de número de vagas" [7, item III].
+- [ ] Não usar a classificação de risco para decidir quem entra no serviço: "na APS, não se recomenda a classificação de risco como forma de acesso ao serviço, pois a maioria das queixas, tanto agudas quanto crônicas sem gravidade, são inerentes ao nível de Atenção Primária, onde o enfermeiro pode atender com autonomia, de acordo com os protocolos institucionais ou municipais, sem a necessidade de consulta médica" [7, item III].
+- [ ] Na APS, o acolhimento "envolve escuta qualificada, identificação das necessidades de saúde, e, em casos de queixas e sintomas, avaliação clínica para a identificação de sinais de alerta" [7, item III].
+
+> **Norma vigente do COFEN sobre classificação de risco:** o Parecer nº 4/2024 cita a Resolução COFEN nº 423/2012 como a norma que regulamenta a participação do enfermeiro na classificação de risco [7, item II, g]. Essa resolução foi **revogada** pela Resolução COFEN nº 661/2021 ("Esta Resolução entra em vigor na data de sua publicação, revogada a Resolução Cofen nº 423/2012" [9, art. 5º]). **A norma vigente é a Resolução COFEN nº 661/2021**, que estabelece:
+> - "No âmbito da Equipe de Enfermagem, a classificação de Risco e priorização da assistência é privativa do Enfermeiro, observadas as disposições legais da profissão" [9, art. 1º];
+> - "Para executar a Classificação de Risco e Priorização da Assistência, o Enfermeiro deverá ter curso de capacitação específico para o Protocolo adotado pela instituição, além de consultório em adequadas condições de ambiente e equipamentos para desenvolvimento da classificação" [9, art. 1º, § 1º];
+> - "Para garantir a segurança do paciente e do profissional responsável pela classificação, deverá ser observado o tempo médio de 04 (quatro) minutos por classificação de risco, com limite de até 15 (quinze) classificações por hora" [9, art. 1º, § 2º];
+> - "O Enfermeiro durante a atividade de Classificação de Risco não deverá exercer outras atividades concomitantemente" [9, art. 2º];
+> - o procedimento "deve ser executado no contexto do Processo de Enfermagem, atendendo-se as determinações da Resolução Cofen nº 358/2009 e aos princípios da Política Nacional de Humanização do SUS" [9, art. 3º].
+
+> **Fontes divergentes (regra 7) – classificação de risco no acesso à APS:**
+> - **CAB 28 (MS, 2013):** propõe uma "classificação geral dos casos de demanda espontânea" com cores (azul, vermelho, amarelo, verde) para organizar o tipo e o tempo do atendimento depois da escuta. Ao mesmo tempo, diz que protocolos de urgência "necessariamente precisam ser ressignificados e ajustados" para a AB e que o acolhimento não deve se reduzir a triagem [1, p. 22, 33-34; 2, p. 17-19].
+> - **SMSA-BH (2014):** usa o Protocolo de Manchester (cores vermelho, laranja, amarelo, verde, azul e branco) para classificar o risco dos usuários com queixa clínica na APS [8, p. 11 e 23-27] (ver bloco F).
+> - **Parecer COFEN nº 4/2024:** "na APS, não se recomenda a classificação de risco como forma de acesso ao serviço" [7, item III].
+>
+> **Mais recente:** Parecer COFEN nº 4/2024 (15/10/2024). Observações: (1) é um parecer de câmara técnica do COFEN, e não norma do Ministério da Saúde; (2) a PNAB vigente continua listando entre as atribuições do enfermeiro "realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" [3, Anexo 1, item 4.2.1, III]. ⚠️ A CONFIRMAR – como o município de Jaboticatubas organiza o acesso.
+
 ### E. O papel do enfermeiro
 Atribuições específicas do enfermeiro na PNAB relacionadas a este tema [3, Anexo 1, item 4.2.1]:
 - [ ] "Realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" (III).
@@ -116,6 +136,11 @@ Atribuições específicas do enfermeiro na PNAB relacionadas a este tema [3, An
 
 Atribuição comum a **todos** os membros da equipe: "Participar do acolhimento dos usuários, proporcionando atendimento humanizado, realizando classificação de risco, identificando as necessidades de intervenções de cuidado, responsabilizando-se pela continuidade da atenção e viabilizando o estabelecimento do vínculo" [3, Anexo 1, item 4.1, VI]. A nota de 2024 repete essa atribuição entre as que destaca para o atendimento de urgências na APS [4, item 5, "e"].
 
+Segundo o Parecer COFEN nº 4/2024 [7, item III]:
+- "Nos casos em que o paciente apresenta uma demanda espontânea sem sinais de alerta, o enfermeiro poderá realizar o atendimento completo, manejar a situação conforme seu escopo de prática e, se necessário, realizar o encaminhamento seguro e responsável do paciente a outro ponto de atenção dentro da rede de saúde."
+- Na ausência de médico, o enfermeiro deve atuar dentro de sua competência ética e legal (Lei nº 7.498/1986 e Decreto nº 94.406/1987), "seguindo as orientações dos protocolos estabelecidos e acionar o serviço de urgência/emergência, quando necessário".
+- O atendimento do enfermeiro deve ser estruturado e documentado de acordo com as etapas do Processo de Enfermagem [7, item II, b].
+
 Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "considerando os protocolos locais ou aqueles recomendados pelo Ministério da Saúde"** [1, p. 26-27; 2, p. 22]:
 - usuária com atraso menstrual: avaliar a possibilidade de solicitar teste de gravidez;
 - tosse sem sinais de gravidade: avaliar a possibilidade de solicitar exame de escarro. O vol. II diz "há mais de três semanas" [2, p. 22]; o vol. I diz "há seis semanas" [1, p. 26]. A fonte mais recente é o vol. II;
@@ -123,6 +148,26 @@ Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "c
 - criança com febre e dispneia leve: antitérmico ou compressa fria pelo enfermeiro antes da avaliação médica, "combinando previamente" [1, p. 33].
 
 > ⚠️ A CONFIRMAR – verificar protocolo municipal de Jaboticatubas. Os exemplos acima dependem de protocolo local que autorize a conduta do enfermeiro. Esta ficha não traz doses: a prescrição segue só o que estiver previsto em protocolo vigente.
+
+### F. Referência provisória: Belo Horizonte (SMSA-BH, 2014)
+> ⚠️ A CONFIRMAR – verificar protocolo municipal de Jaboticatubas. Todo este bloco vem de documento de Belo Horizonte, usado só como referência provisória [8].
+
+- [ ] Diretrizes da SMSA-BH para a demanda espontânea [8, p. 11]:
+  - "Avaliar todos os usuários com queixa clínica durante todo o período de funcionamento da unidade, independente de pertencerem à área adscrita do centro de saúde e da presença ou não de médico na unidade."
+  - "Avaliar o risco dos usuários com queixa clínica, considerando também o sofrimento, o público prioritário (previsto em portaria da SMSA/SUS-BH ) e as condições de vulnerabilidade individual, familiar e social para a definição da conduta."
+  - "Utilizar ferramenta padronizada pela SMSA/PBH para classificar o risco clínico dos usuários, sendo o enfermeiro o profissional preferencial para realizar essa avaliação."
+  - "Realizar o atendimento dos usuários com demanda espontânea sem queixa clínica que necessitem de resposta da ESF/ESB preferencialmente pelos auxiliares/técnicos das equipes."
+  - A falta de documento não impede o atendimento: "a avaliação de risco e o atendimento dos casos agudos devem ser garantidos independente do usuário apresentar documentação."
+- [ ] Separar a demanda espontânea **com** queixa clínica (sinais e/ou sintomas) da demanda **sem** queixa clínica (por exemplo, renovação de receita, mostrar exames, vacinação, questões administrativas) [8, p. 8-9, Quadro 1].
+- [ ] Recomendações para a agenda [8, p. 10 e 13]:
+  - "Evitar a divisão da agenda por programas";
+  - "agenda aberta": espaço flexível para atendimentos no mesmo dia;
+  - "agenda intermediária": espaços para consultas de quem precisa de avaliação em curto prazo (por exemplo, reavaliação de caso agudo ou exame crítico alterado);
+  - reformular a agenda periodicamente, em equipe, a partir de dados e indicadores.
+- [ ] Atribuições do enfermeiro na demanda espontânea em BH [8, p. 14]: "Acolher e avaliar o risco dos usuários com queixa clínica considerando vulnerabilidades e necessidades de atendimento oportuno; reavaliar o risco dos usuários caso apresentem piora clínica; realizar gestão da sala de espera e do fluxo do usuário pós-classificação; realizar atendimento clínico conforme protocolos institucionais e fluxos estabelecidos; resolver casos com queixas não-clínicas de acordo com suas competências; [...] referenciar usuários que necessitam de atendimento médico para outros pontos de atenção da rede caso os mesmos não possam ser atendidos no centro de saúde."
+- [ ] Público prioritário (maiores de 60 anos, gestantes e lactantes, crianças menores de 2 anos e pessoas com deficiência ou mobilidade reduzida): "são condições que não modificam a prioridade clínica", mas são atendidas de forma preferencial entre os de mesma prioridade clínica [8, p. 28].
+
+> **Fontes divergentes (regra 7) – limite de atendimentos:** o documento de BH admite que, "em dias de pico de demanda [...], pode ser necessário pactuar um limite para o atendimento" (número de consultas médicas) [8, p. 12-13]. O CAB 28 diz que cota de "consultas do dia" (senhas limitadas) costuma ser o contrário da equidade [1, p. 32], e o Parecer COFEN nº 4/2024 diz que todo usuário deve ser acolhido "independentemente da área de abrangência ou limitação de número de vagas" [7, item III]. **Mais recente:** Parecer COFEN nº 4/2024.
 
 ## Pontos de atenção e quando encaminhar
 - O acolhimento **não deve se restringir a uma triagem para atendimento médico** [1, p. 22 e 39; 3, Anexo 1, item 5, VI, c].
@@ -148,13 +193,16 @@ Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "c
 4. BRASIL. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Apoio à Gestão da Atenção Primária. **Nota Informativa nº 6/2024-DGAPS/SAPS/MS**: diretrizes para a organização e processo de trabalho na Atenção Primária à Saúde. Brasília, 7 maio 2024. Processo SEI nº 25000.059114/2024-72; documento SEI nº 0040548155. Itens 3 (Processo de trabalho), 4 (Atendimento a urgência e emergência na APS) e 5 (Atribuições). Autenticidade conferível em: http://sei.saude.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 (código verificador 0040548155, código CRC A8CA986E).
 5. BRASIL. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. **Carteira de Serviços da Atenção Primária à Saúde (CaSAPS)**: versão profissionais de saúde e gestores. Brasília: Ministério da Saúde, 2020. 1. ed., versão eletrônica. "Sobre a Carteira de Serviços" (p. 8-10); itens 39 (p. 33), 85 e 86 (p. 45). Cópia consultada, hospedada pela Secretaria de Estado da Saúde de São Paulo (SES-SP): https://cdr.saude.sp.gov.br/wp-content/uploads/2022/09/casaps.pdf. Link oficial do Ministério da Saúde: ⚠️ PENDENTE (o endereço https://bvsms.saude.gov.br/bvs/publicacoes/carteira_servicos_atencao_primaria.pdf retornou 404 em 08/12/2026).
 6. BRASIL. Ministério da Saúde. **Portaria GM/MS nº 9.584, de 22 de dezembro de 2025**. Altera as Portarias de Consolidação GM/MS nºs 2, 5 e 6, de 28 de setembro de 2017, para instituir o Programa de Atenção Domiciliar à Pessoa Idosa (Padi) e definir critérios para o repasse de incentivo financeiro adicional à equipe Multiprofissional (eMulti), no âmbito da APS. Diário Oficial da União, Brasília, 23 dez. 2025, ed. 244, Seção 1, p. 297. Arts. 2º (inclui a Seção V, arts. 40-A a 40-M, no Anexo XXII da PRC nº 2/2017) e 5º (revoga a Portaria GM/MS nº 635/2023). Disponível em: https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.584-de-22-de-dezembro-de-2025-677630929
+7. CONSELHO FEDERAL DE ENFERMAGEM (COFEN). Câmara Técnica de Enfermagem em Atenção Primária à Saúde (CTEAPS). **Parecer nº 4/2024/COFEN/CAMTEC/CTEAPS**: esclarecimento sobre acolhimento e classificação de risco na APS. Brasília, 15 out. 2024. Processo nº 00196.002674/2024-84; documento SEI nº 0431426. Itens II (Fundamentação e análise) e III (Análise conclusiva). Autenticidade conferível em: https://sei.cofen.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 (código verificador 0431426, código CRC 59278EEA). Link oficial: https://cofen.gov.br/wp-content/uploads/2025/02/Parecer-no-4-2024-COFEN-CAMTEC-CTEAP.pdf. Observação: o Parecer cita a Resolução COFEN nº 423/2012, revogada pela Resolução COFEN nº 661/2021 [9, art. 5º].
+8. BELO HORIZONTE. Secretaria Municipal de Saúde (SMSA/PBH). **Demanda espontânea na Atenção Primária à Saúde em Belo Horizonte**: recomendações para organização do processo de trabalho no nível local. Belo Horizonte: SMSA, 2014. Itens 3 (p. 8-10), 4 (p. 10-11), 5.2 e 5.3 (p. 12-14), 6 (p. 23-27) e 7.2 (p. 28). Link oficial: https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/saude/2018/documentos/documento-demanda-espontanea.pdf. ⚠️ A CONFIRMAR – referência provisória; verificar protocolo municipal de Jaboticatubas.
+9. CONSELHO FEDERAL DE ENFERMAGEM (COFEN). **Resolução COFEN nº 661/2021**: atualiza e normatiza, no âmbito do Sistema Cofen/Conselhos Regionais de Enfermagem, a participação da Equipe de Enfermagem na atividade de Classificação de Risco. Brasília, 9 mar. 2021. Arts. 1º (caput, §§ 1º e 2º), 2º, 3º e 5º (revoga a Resolução COFEN nº 423/2012). Link oficial: https://www.cofen.gov.br/resolucao-cofen-no-661-2021
 
-> As páginas dos itens 1, 2 e 5 são as numeradas na publicação. A PNAB é citada por item do Anexo 1 do Anexo XXII, porque a paginação muda conforme a impressão.
+> As páginas dos itens 1, 2, 5 e 8 são as numeradas na publicação. A PNAB é citada por item do Anexo 1 do Anexo XXII, porque a paginação muda conforme a impressão.
 
 ## Pendências desta ficha
 - ✅ **PNAB – itens citados conferidos no texto compilado** da PRC nº 2/2017, Anexo XXII, com notas de alteração até 25/09/2026: a redação é a mesma de 2017, sem notas de alteração [3]. A Portaria 9.584/2025 já aparece incorporada ao texto compilado (arts. 40-A a 40-M) [3; 6].
   - Atenção: o texto compilado só registra as alterações até a data em que foi atualizado. Conferir de novo se surgir portaria mais recente.
-- ⚠️ PENDENTE – **vigência do CAB 28 (vol. I e II) não confirmada.** A CaSAPS (2020) ainda o indica como leitura de referência [5, itens 39, 85 e 86], mas é preciso verificar se o Ministério publicou documento mais recente.
-- ⚠️ PENDENTE – **versão e link da CaSAPS.** A edição usada é a de 2020, que se apresenta como "documento-base com revisão regular" [5, p. 9]. Falta confirmar se existe versão mais nova e localizar o link oficial atual do Ministério da Saúde. Por enquanto, a ficha cita a cópia hospedada pela SES-SP [5].
-- ⚠️ PENDENTE – fonte não localizada: **protocolo municipal de acolhimento/classificação de risco de Jaboticatubas** (e da SMSA-BH como referência provisória).
-- ⚠️ PENDENTE – fonte não localizada: **resoluções ou pareceres do COFEN/COREN-MG** sobre a classificação de risco pelo enfermeiro na APS.
+- **CAB 28 (vol. I e II):** segundo a autora, não há documento do Ministério da Saúde que o substitua, e a Nota Informativa nº 6/2024 [4] é o complemento mais recente. A CaSAPS (2020) ainda o indica como leitura de referência [5, itens 39, 85 e 86].
+- **CaSAPS:** segundo a autora, a edição de 2020 é a versão nacional mais recente. ⚠️ PENDENTE – **link oficial do Ministério da Saúde**; por enquanto, a ficha cita a cópia hospedada pela SES-SP [5].
+- ⚠️ PENDENTE – **COREN-MG:** nenhum parecer do COREN-MG sobre o tema foi localizado.
+- ⚠️ PENDENTE – fonte não localizada: **protocolo municipal de acolhimento/classificação de risco de Jaboticatubas**. Enquanto isso, a ficha usa o documento da SMSA-BH (2014) como referência provisória [8].
