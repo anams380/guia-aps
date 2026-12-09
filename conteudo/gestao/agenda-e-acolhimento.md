@@ -1,0 +1,146 @@
+# Organização da agenda e acolhimento à demanda espontânea (com classificação de risco e vulnerabilidade)
+
+- **Módulo:** gestao
+- **Status:** rascunho
+- **Última revisão:** 2026-12-09
+
+> Só a autora muda o status para "revisado".
+
+## Resumo
+O acolhimento é uma prática presente em todas as relações de cuidado. Ele não se reduz a uma etapa, a um lugar ou a um único profissional, e deve acontecer durante todo o horário de funcionamento da UBS [1, p. 19 e 25; 3, Anexo, item 5, VI].
+Na demanda espontânea, a escuta qualificada com avaliação de risco e vulnerabilidade define o tipo de oferta de cuidado e o tempo em que ela deve ocorrer [1, p. 32-34; 2, p. 16-19].
+Para isso funcionar, a agenda da equipe precisa garantir ao mesmo tempo a retaguarda para os casos agudos e a continuidade do cuidado programado [1, p. 35-36].
+Pela PNAB, é atribuição do enfermeiro "realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" [3, Anexo, item 4.2.1, III].
+
+## O que fazer
+
+### A. Organizar a agenda da equipe
+O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realidade de cada equipe, e não como formato obrigatório [1, p. 36].
+
+- [ ] Reservar uma **agenda programada para grupos específicos** (ações programáticas). A periodicidade deve se pautar pela avaliação de risco e vulnerabilidade. Essas pessoas "não devem 'disputar' as vagas de seu acompanhamento no acolhimento": a pessoa já sai da consulta com o retorno marcado (data e hora), intercalando, por exemplo, consultas médicas e de enfermagem [1, p. 35].
+- [ ] Reservar uma **agenda de atendimentos agudos**, identificados a partir do acolhimento e atendidos, de preferência, segundo a estratificação de risco [1, p. 35].
+- [ ] Reservar uma **agenda de retorno/reavaliação**, também para usuários que não fazem parte de ações programáticas. É a parte dos atendimentos de cada profissional usada para marcar retornos (por exemplo, para reavaliar a evolução de um tratamento) [1, p. 35-36].
+- [ ] Construir a agenda com base em critérios (por exemplo, estimar o número de consultas programadas para gestantes por semana) e ir ajustando com o tempo o número de vagas reservadas para a retaguarda do acolhimento [1, p. 36].
+- [ ] Evitar uma programação "estanque" por categorias ou grupos. Reservar vagas para um grupo não significa atender só esse grupo naquele turno [1, p. 36]. A PNAB também recomenda "evitar a divisão de agenda segundo critérios de problemas de saúde, ciclos de vida, gênero e patologias dificultando o acesso dos usuários" [3, Anexo, item 5, X].
+- [ ] Sempre que possível, agendar **por hora marcada**, para distribuir melhor os usuários ao longo do dia [1, p. 36]. A PNAB cita outras formas de agendamento para assegurar o acesso, como "por hora marcada, por telefone, e-mail, etc." [3, Anexo, item 5, V].
+- [ ] Planejar a agenda de forma **compartilhada** por todos os profissionais [3, Anexo, item 5, X].
+- [ ] Acompanhar indicadores da agenda [1, p. 36-37]:
+  - tempo médio de espera para agendamento/realização de consulta;
+  - proporção entre as diferentes ofertas da agenda (% de ações programáticas ou de agudos atendidos);
+  - proporção de dias/turnos em que as vagas para agudos são insuficientes e a agenda "estoura";
+  - proporção de faltosos às consultas agendadas não programáticas;
+  - proporção de faltosos às consultas programáticas;
+  - proporção de usuários que chegam atrasados às consultas com hora marcada.
+- [ ] Quando houver vaga no dia (por exemplo, por faltas), aproveitar para atender quem seria agendado para depois [1, p. 27 e 34; 2, p. 17].
+
+### B. Organizar o acolhimento na UBS
+- [ ] Garantir que o acolhimento aconteça **durante todo o horário de funcionamento da UBS** [3, Anexo, item 5, VI]. O CAB 28 aponta como insuficiente fazer a escuta só no início do turno e criar barreiras para quem chega "fora do horário estipulado" [1, p. 25].
+- [ ] Assegurar o acolhimento e a escuta qualificada "mesmo que não sejam da área de abrangência da unidade, com classificação de risco e encaminhamento responsável" [3, Anexo, item 3.3].
+- [ ] Definir em equipe a **modelagem de acolhimento** da unidade [1, p. 29-31; 2, p. 19]:
+  1. **Equipe de referência do usuário:** cada usuário é acolhido por profissionais da sua própria equipe. Uma das variações é o enfermeiro de cada equipe fazer a primeira escuta, com o médico na retaguarda dos casos agudos.
+  2. **Equipe de acolhimento do dia:** em unidades com mais de uma equipe, uma equipe "escalada" atende a demanda espontânea de todas as áreas.
+  3. **Acolhimento misto:** combina os dois modelos anteriores.
+  4. **Acolhimento coletivo:** escuta em grupo no início do turno, que deve ser obrigatoriamente articulada à escuta individualizada.
+- [ ] Combinar quem recebe o usuário, como avaliar risco e vulnerabilidade, o que fazer de imediato, quando encaminhar ou agendar consulta médica e como organizar as agendas [1, p. 22; 3, Anexo, item 5, VI, c].
+- [ ] Seguir a lógica do fluxograma do CAB 28 [1, p. 26-28; 2, p. 21-23]:
+  1. usuário com atividade agendada → encaminhar para a atividade;
+  2. usuário que precisa de atendimento da rotina da unidade (vacina, coleta, farmácia, curativo etc.) → encaminhar para o setor;
+  3. demais casos → espaço adequado para escuta, avaliação de risco e vulnerabilidade, discussão com a equipe se necessário e definição da oferta de cuidado;
+  4. problema agudo → atendimento imediato, prioritário ou no dia; problema não agudo → ofertas programadas.
+- [ ] Envolver a recepção e os demais trabalhadores da unidade na identificação de sinais evidentes de risco ou sofrimento intenso, com contato direto com quem faz a primeira escuta [1, p. 30 e 32; 1, p. 43].
+- [ ] Garantir um espaço reservado para a escuta, porque a exposição pública do motivo da procura pode intimidar ou desrespeitar o usuário [1, p. 32; 2, p. 16].
+- [ ] Informar o usuário, já no primeiro contato, sobre o processo de trabalho da equipe e o fluxo da demanda espontânea, incluindo a possibilidade de diferentes tempos de espera [2, p. 20].
+
+### C. Primeira escuta: o que faz parte (CAB 28 vol. II, item 1.3)
+"Faz parte do processo de trabalho da equipe 'na primeira escuta do usuário'" [2, p. 20]:
+- [ ] Avaliar a necessidade de cuidados imediatos.
+- [ ] Prestar ou facilitar os primeiros cuidados.
+- [ ] Identificar as vulnerabilidades individuais ou coletivas.
+- [ ] Classificar o risco para definir as prioridades de cuidado.
+- [ ] Organizar a disposição dos pacientes no serviço: acomodar quem precisa de observação ou de administração de medicação, quem está esperando remoção para outro serviço e os suspeitos de doenças infectocontagiosas de transmissão aérea.
+- [ ] Encaminhar o usuário para o cuidado de acordo com sua classificação.
+- [ ] Estar atento também às necessidades de saúde bucal [2, p. 20].
+
+### D. Classificar risco e vulnerabilidade
+**Classificação geral dos casos de demanda espontânea na Atenção Básica**, copiada do CAB 28 vol. II [2, p. 19]. As cores aparecem no quadro do vol. II e no fluxograma do vol. I [1, p. 28].
+
+| Cor no CAB 28 | Situação | Condutas possíveis (texto da fonte) |
+|---|---|---|
+| 🔵 Azul | **Situação não aguda** | "Orientação específica e/ou sobre as ofertas da unidade. Adiantamento de ações previstas em protocolos (ex.: teste de gravidez, imunização). Agendamento/programação de intervenções. Contudo, vale salientar que o tempo para o agendamento deve levar em consideração a história, vulnerabilidade e o quadro clínico da queixa." |
+| 🔴 Vermelho | **Aguda – Atendimento imediato (alto risco de vida)** | "necessita de intervenção da equipe no mesmo momento, obrigatoriamente com a presença do médico. Ex.: Parada cardiorrespiratoria, dificuldade respiratória grave, convulsão, rebaixamento do nível de consciência, dor severa." |
+| 🟡 Amarelo | **Aguda – Atendimento prioritário (risco moderado)** | "necessita de intervenção breve da equipe, podendo ser ofertada inicialmente medidas de conforto pela enfermagem até a nova avaliação do profissional mais indicado para o caso. Influencia na ordem de atendimento. Ex.: Crise asmática leve e moderada, febre sem complicação, gestante com dor abdominal, usuários com suspeita de doenças transmissíveis, pessoas com ansiedade significativa, infecções orofaciais disseminadas, hemorragias bucais espontâneas ou decorrentes de trauma, suspeita de violência." |
+| 🟢 Verde | **Aguda – Atendimento no dia (risco baixo ou ausência de risco com vulnerabilidade importante)** | "situação que precisa ser manejada no mesmo dia pela equipe levando em conta a estratificação de risco biológico e a vulnerabilidade psicossocial. O manejo poderá ser feito pelo enfermeiro e/ou médico e/ou odontólogo ou profissionais do Núcleo de Apoio à Saúde da Família (NASF) dependendo da situação e dos protocolos locais. Ex.: disúria, tosse sem sinais de risco, dor lombar leve, renovação de medicamento de uso contínuo, conflito familiar, usuário que não conseguirá acessar o serviço em outro momento." |
+
+> **Fontes divergentes (regra 7):** o vol. I [1, p. 34] traz a mesma classificação, com estas diferenças:
+> - na situação não aguda, não cita "imunização" nem a observação sobre o tempo para o agendamento;
+> - o título é "Situação aguda" (o vol. II diz "Situação aguda ou crônica agudizada");
+> - no prioritário, os exemplos são: "crise asmática leve e moderada, febre sem complicação, gestante com dor abdominal, usuários que necessitam de isolamento, pessoas com ansiedade significativa";
+> - no atendimento no dia, o manejo é "pelo enfermeiro e/ou médico e/ou odontólogo" (sem citar o NASF), e o exemplo é "renovação de medicamento de uso contínuo que já terminou".
+>
+> **Mais recente:** vol. II (© 2012; o vol. I é © 2011; os dois são 1ª ed., 1ª reimpr., 2013).
+
+- [ ] Encarar a classificação de forma **dinâmica**: o grau de risco pode mudar com o usuário ainda na unidade ou depois de ter saído dela [1, p. 33; 2, p. 19].
+- [ ] Não olhar só o risco biológico. Condições de grande vulnerabilidade (riscos sociais ou subjetivos) podem exigir intervenção no mesmo dia, agendamento para data próxima ou projeto terapêutico singular em curto prazo, "mesmo com risco biológico baixo" [1, p. 33; 2, p. 17].
+- [ ] Fazer da avaliação, de preferência, um processo **dialógico**, que escuta a avaliação que o próprio usuário faz da sua situação [1, p. 34; 2, p. 18].
+- [ ] Usar as perguntas sugeridas para avaliar a vivência do problema e a vulnerabilidade [1, p. 35]:
+  1. "O que você acha que está acontecendo?"
+  2. "Por que essa situação incomoda você?"
+  3. "Como essa situação interfere na sua vida?"
+  4. "Como você percebe que a equipe pode ajudar hoje?"
+- [ ] Pactuar em equipe os critérios e sinais de risco. Protocolos de urgência podem servir de referência, mas "necessariamente precisam ser ressignificados e ajustados" para a Atenção Básica [1, p. 33; 2, p. 17].
+- [ ] Usar o acolhimento como oportunidade de ofertar ou programar outros cuidados para pessoas vulneráveis que chegam com queixa simples, por exemplo quem está com puericultura ou citopatológico atrasado [1, p. 33; 2, p. 17].
+- [ ] Registrar no prontuário as informações do acolhimento com classificação de risco [3, Anexo, item 5, VI, a; 2, p. 18] e fazer as notificações compulsórias previstas [2, p. 18].
+- [ ] Definir o **desfecho** do acolhimento com classificação de risco. A PNAB lista [3, Anexo, item 5, VI, a]:
+  - consulta ou procedimento imediato;
+  - consulta ou procedimento em horário disponível no mesmo dia;
+  - agendamento de consulta ou procedimento em data futura, para usuário do território;
+  - procedimento para resolver demanda simples prevista em protocolo, "como renovação de receitas para pessoas com condições crônicas, condições clínicas estáveis ou solicitação de exames para o seguimento de linha de cuidado bem definida";
+  - encaminhamento a outro ponto de atenção da RAS, mediante contato prévio e respeitando o protocolo aplicável;
+  - orientação sobre territorialização e fluxos da RAS, indicando o serviço que deve ser procurado, quando a classificação não exigir atendimento no momento.
+
+### E. O papel do enfermeiro
+Atribuições específicas do enfermeiro na PNAB relacionadas a este tema [3, Anexo, item 4.2.1]:
+- [ ] "Realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" (III).
+- [ ] "Realizar consulta de enfermagem, procedimentos, solicitar exames complementares, prescrever medicações conforme protocolos, diretrizes clínicas e terapêuticas, ou outras normativas técnicas estabelecidas pelo gestor federal, estadual, municipal ou do Distrito Federal, observadas as disposições legais da profissão" (II).
+- [ ] "Realizar atividades em grupo e encaminhar, quando necessário, usuários a outros serviços, conforme fluxo estabelecido pela rede local" (V).
+- [ ] "Supervisionar as ações do técnico/auxiliar de enfermagem e ACS" (VII).
+- [ ] "Implementar e manter atualizados rotinas, protocolos e fluxos relacionados a sua área de competência na UBS" (VIII).
+
+Atribuição comum a **todos** os membros da equipe: "Participar do acolhimento dos usuários, proporcionando atendimento humanizado, realizando classificação de risco, identificando as necessidades de intervenções de cuidado, responsabilizando-se pela continuidade da atenção e viabilizando o estabelecimento do vínculo" [3, Anexo, item 4.1, VI].
+
+Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "considerando os protocolos locais ou aqueles recomendados pelo Ministério da Saúde"** [1, p. 26-27; 2, p. 22]:
+- usuária com atraso menstrual: avaliar a possibilidade de solicitar teste de gravidez;
+- tosse sem sinais de gravidade: avaliar a possibilidade de solicitar exame de escarro. O vol. II diz "há mais de três semanas" [2, p. 22]; o vol. I diz "há seis semanas" [1, p. 26]. A fonte mais recente é o vol. II;
+- criança com diarreia leve sem sinal de risco: oferecer sais para reidratação oral e orientar sobre cuidados e sinais de risco [1, p. 27];
+- criança com febre e dispneia leve: antitérmico ou compressa fria pelo enfermeiro antes da avaliação médica, "combinando previamente" [1, p. 33].
+
+> ⚠️ A CONFIRMAR – verificar protocolo municipal de Jaboticatubas. Os exemplos acima dependem de protocolo local que autorize a conduta do enfermeiro. Esta ficha não traz doses: a prescrição segue só o que estiver previsto em protocolo vigente.
+
+## Pontos de atenção e quando encaminhar
+- O acolhimento **não deve se restringir a uma triagem para atendimento médico** [1, p. 22 e 39; 3, Anexo, item 5, VI, c].
+- Fila e cota de "consultas do dia" (senhas limitadas) por ordem de chegada costumam ser o contrário do princípio da equidade [1, p. 32; 2, p. 16].
+- Na AB não é necessário adotar limites rígidos de tempo para o atendimento após a primeira escuta, "a não ser em situações de alto risco, nas quais a intervenção imediata se faz necessária" [2, p. 16; 1, p. 33].
+- O processo de trabalho deve permitir que casos de urgência/emergência tenham prioridade, "independentemente do número de consultas agendadas no período". A UBS deve "prover atendimento adequado à situação e dar suporte até que os usuários sejam acolhidos em outros pontos de atenção da RAS" [3, Anexo, item 5, VI, a].
+- Na situação de **alto risco de vida** (vermelho), o atendimento é imediato e "obrigatoriamente com a presença do médico" [2, p. 19].
+- Se houver alto risco de vida, a prioridade é a preservação da vida; a vulnerabilidade é abordada no momento oportuno [1, p. 34; 2, p. 18].
+- Atenção a sinais não verbais e ao que está além da queixa referida, como cefaleia frequente que esconde violência doméstica [2, p. 18].
+- Discordâncias sobre a classificação entre quem escuta e quem atende devem virar tema de educação permanente, e não crítica [1, p. 31; 1, p. 46].
+- **Encaminhar quando:**
+  - for emergência: a equipe deve "diagnosticar precocemente os casos graves, iniciar manobras de suporte básico de vida e acionar o serviço de remoção" [1, p. 44];
+  - o usuário precisar de outros recursos assistenciais: encaminhar a outro ponto de atenção da RAS "mediante contato prévio, respeitado o protocolo aplicável" [3, Anexo, item 5, VI, a];
+  - os fluxos de encaminhamento e remoção devem ser pactuados com a rede de urgência (Central de Regulação, SAMU, UPA/pronto-socorro) [1, p. 45-46]. ⚠️ PENDENTE – fluxo de Jaboticatubas não localizado;
+  - mesmo quando a situação não é aguda e o usuário é de fora da área de abrangência, ele recebe orientação e "encaminhamento seguro com responsabilização" [1, p. 28, fluxograma].
+
+## Referências
+1. BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. **Acolhimento à demanda espontânea**. Brasília: Ministério da Saúde, 2013. 1. ed., 1. reimpr. (Cadernos de Atenção Básica, n. 28, v. I). Itens 2.1-2.3 (p. 19-22); cap. 3 (p. 25-40); itens 4.1-4.3 (p. 43-46). Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/acolhimento_demanda_espontanea_cab28v1.pdf
+2. BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. **Acolhimento à demanda espontânea: queixas mais comuns na Atenção Básica**. Brasília: Ministério da Saúde, 2013. 1. ed., 1. reimpr. (Cadernos de Atenção Básica, n. 28, v. II). Cap. 1, itens 1.1-1.4 (p. 15-23). Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/acolhimento_demanda_espontanea_queixas_comuns_cab28v2.pdf
+3. BRASIL. Ministério da Saúde. **Portaria nº 2.436, de 21 de setembro de 2017**. Aprova a Política Nacional de Atenção Básica (PNAB). Anexo: itens 3.3 (Funcionamento), 4.1 (atribuições comuns), 4.2.1 (Enfermeiro) e 5 (Do processo de trabalho na Atenção Básica), incisos V, VI e X. Texto consultado no Saúde Legis em 08/12/2026. Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html
+
+> As páginas dos itens 1 e 2 são as numeradas na publicação impressa. A PNAB é citada por item do Anexo, porque a paginação muda conforme a impressão.
+
+## Pendências desta ficha
+- ⚠️ PENDENTE – **Vigência da PNAB não confirmada.** O texto consultado é o original de 2017 publicado no Saúde Legis, sem anotações de alteração. É preciso verificar se houve consolidação ou alterações posteriores que afetem os itens citados (por exemplo, o termo "Nasf-AB").
+- ⚠️ PENDENTE – **Vigência do CAB 28 (vol. I e II) não confirmada.** É preciso verificar se o Ministério da Saúde publicou documento mais recente sobre acolhimento à demanda espontânea.
+- ⚠️ PENDENTE – fonte não localizada: **Carteira de Serviços da APS (CaSAPS).** O link oficial (https://bvsms.saude.gov.br/bvs/publicacoes/carteira_servicos_atencao_primaria.pdf) retornou "Página não encontrada" (404) em 08/12/2026.
+- ⚠️ PENDENTE – fonte não localizada: **protocolo municipal de acolhimento/classificação de risco de Jaboticatubas** (e da SMSA-BH como referência provisória).
+- ⚠️ PENDENTE – fonte não localizada: **resoluções ou pareceres do COFEN/COREN-MG** sobre a classificação de risco pelo enfermeiro na APS.
