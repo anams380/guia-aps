@@ -7,11 +7,11 @@
 > Só a autora muda o status para "revisado".
 
 ## Resumo
-O acolhimento é uma prática presente em todas as relações de cuidado. Ele não se reduz a uma etapa, a um lugar ou a um único profissional, e deve acontecer durante todo o horário de funcionamento da UBS [1, p. 19 e 25; 3, Anexo, item 5, VI].
+O acolhimento é uma prática presente em todas as relações de cuidado. Ele não se reduz a uma etapa, a um lugar ou a um único profissional, e deve acontecer durante todo o horário de funcionamento da UBS [1, p. 19 e 25; 3, Anexo 1, item 5, VI].
 Na demanda espontânea, a escuta qualificada com avaliação de risco e vulnerabilidade define o tipo de oferta de cuidado e o tempo em que ela deve ocorrer [1, p. 32-34; 2, p. 16-19].
 Para isso funcionar, a agenda da equipe precisa garantir ao mesmo tempo a retaguarda para os casos agudos e a continuidade do cuidado programado [1, p. 35-36].
 O "atendimento à demanda espontânea com avaliação de risco" faz parte da Carteira de Serviços da APS, para adultos e idosos e para crianças e adolescentes [5, itens 39 e 85]. O Ministério da Saúde reforçou em 2024 que os casos de urgência/emergência devem ter prioridade, "independentemente do número de consultas agendadas no período" [4, item 4].
-Pela PNAB, é atribuição do enfermeiro "realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" [3, Anexo, item 4.2.1, III].
+Pela PNAB, é atribuição do enfermeiro "realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" [3, Anexo 1, item 4.2.1, III].
 
 ## O que fazer
 
@@ -22,10 +22,10 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 - [ ] Reservar uma **agenda de atendimentos agudos**, identificados a partir do acolhimento e atendidos, de preferência, segundo a estratificação de risco [1, p. 35].
 - [ ] Reservar uma **agenda de retorno/reavaliação**, também para usuários que não fazem parte de ações programáticas. É a parte dos atendimentos de cada profissional usada para marcar retornos (por exemplo, para reavaliar a evolução de um tratamento) [1, p. 35-36].
 - [ ] Construir a agenda com base em critérios (por exemplo, estimar o número de consultas programadas para gestantes por semana) e ir ajustando com o tempo o número de vagas reservadas para a retaguarda do acolhimento [1, p. 36].
-- [ ] Evitar uma programação "estanque" por categorias ou grupos. Reservar vagas para um grupo não significa atender só esse grupo naquele turno [1, p. 36]. A PNAB também recomenda "evitar a divisão de agenda segundo critérios de problemas de saúde, ciclos de vida, gênero e patologias dificultando o acesso dos usuários" [3, Anexo, item 5, X].
-- [ ] Sempre que possível, agendar **por hora marcada**, para distribuir melhor os usuários ao longo do dia [1, p. 36]. A PNAB cita outras formas de agendamento para assegurar o acesso, como "por hora marcada, por telefone, e-mail, etc." [3, Anexo, item 5, V].
-- [ ] Planejar a agenda de forma **compartilhada** por todos os profissionais [3, Anexo, item 5, X].
-- [ ] Organizar o acesso para "acolher e resolver os agravos de maior incidência no território e não apenas as ações programáticas", garantindo também "o primeiro atendimento às urgências/emergências" [4, item 3 (Acesso); 3, Anexo, item 5, V].
+- [ ] Evitar uma programação "estanque" por categorias ou grupos. Reservar vagas para um grupo não significa atender só esse grupo naquele turno [1, p. 36]. A PNAB também recomenda "evitar a divisão de agenda segundo critérios de problemas de saúde, ciclos de vida, gênero e patologias dificultando o acesso dos usuários" [3, Anexo 1, item 5, X].
+- [ ] Sempre que possível, agendar **por hora marcada**, para distribuir melhor os usuários ao longo do dia [1, p. 36]. A PNAB cita outras formas de agendamento para assegurar o acesso, como "por hora marcada, por telefone, e-mail, etc." [3, Anexo 1, item 5, V].
+- [ ] Planejar a agenda de forma **compartilhada** por todos os profissionais [3, Anexo 1, item 5, X].
+- [ ] Organizar o acesso para "acolher e resolver os agravos de maior incidência no território e não apenas as ações programáticas", garantindo também "o primeiro atendimento às urgências/emergências" [4, item 3 (Acesso); 3, Anexo 1, item 5, V].
 - [ ] Acompanhar indicadores da agenda [1, p. 36-37]:
   - tempo médio de espera para agendamento/realização de consulta;
   - proporção entre as diferentes ofertas da agenda (% de ações programáticas ou de agudos atendidos);
@@ -36,14 +36,14 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 - [ ] Quando houver vaga no dia (por exemplo, por faltas), aproveitar para atender quem seria agendado para depois [1, p. 27 e 34; 2, p. 17].
 
 ### B. Organizar o acolhimento na UBS
-- [ ] Garantir que o acolhimento aconteça **durante todo o horário de funcionamento da UBS** [3, Anexo, item 5, VI]. O CAB 28 aponta como insuficiente fazer a escuta só no início do turno e criar barreiras para quem chega "fora do horário estipulado" [1, p. 25].
-- [ ] Assegurar o acolhimento e a escuta qualificada "mesmo que não sejam da área de abrangência da unidade, com classificação de risco e encaminhamento responsável" [3, Anexo, item 3.3].
+- [ ] Garantir que o acolhimento aconteça **durante todo o horário de funcionamento da UBS** [3, Anexo 1, item 5, VI]. O CAB 28 aponta como insuficiente fazer a escuta só no início do turno e criar barreiras para quem chega "fora do horário estipulado" [1, p. 25].
+- [ ] Assegurar o acolhimento e a escuta qualificada "mesmo que não sejam da área de abrangência da unidade, com classificação de risco e encaminhamento responsável" [3, Anexo 1, item 3.3].
 - [ ] Definir em equipe a **modelagem de acolhimento** da unidade [1, p. 29-31; 2, p. 19]:
   1. **Equipe de referência do usuário:** cada usuário é acolhido por profissionais da sua própria equipe. Uma das variações é o enfermeiro de cada equipe fazer a primeira escuta, com o médico na retaguarda dos casos agudos.
   2. **Equipe de acolhimento do dia:** em unidades com mais de uma equipe, uma equipe "escalada" atende a demanda espontânea de todas as áreas.
   3. **Acolhimento misto:** combina os dois modelos anteriores.
   4. **Acolhimento coletivo:** escuta em grupo no início do turno, que deve ser obrigatoriamente articulada à escuta individualizada.
-- [ ] Combinar quem recebe o usuário, como avaliar risco e vulnerabilidade, o que fazer de imediato, quando encaminhar ou agendar consulta médica e como organizar as agendas [1, p. 22; 3, Anexo, item 5, VI, c].
+- [ ] Combinar quem recebe o usuário, como avaliar risco e vulnerabilidade, o que fazer de imediato, quando encaminhar ou agendar consulta médica e como organizar as agendas [1, p. 22; 3, Anexo 1, item 5, VI, c].
 - [ ] Seguir a lógica do fluxograma do CAB 28 [1, p. 26-28; 2, p. 21-23]:
   1. usuário com atividade agendada → encaminhar para a atividade;
   2. usuário que precisa de atendimento da rotina da unidade (vacina, coleta, farmácia, curativo etc.) → encaminhar para o setor;
@@ -54,7 +54,7 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 - [ ] Informar o usuário, já no primeiro contato, sobre o processo de trabalho da equipe e o fluxo da demanda espontânea, incluindo a possibilidade de diferentes tempos de espera [2, p. 20].
 - [ ] Conhecer o que a APS deve atender: na nota de 2024, o Ministério cita a Portaria nº 2.048/2002, segundo a qual se considera atendimento de urgência de baixa gravidade/complexidade na APS "o acolhimento dos quadros agudos ou crônicos agudizados de sua área de abrangência de cobertura, cuja complexidade seja compatível com este nível de assistência" [4, item 4].
 - [ ] Em situações emergenciais, saber que os atendimentos "não precisam ser realizados somente na Unidade Básica de Saúde", podendo ser organizados em ginásios, tendas, estruturas temporárias e outros espaços comunitários [4, item 3].
-- [ ] Contar com a **eMulti** vinculada à equipe, quando houver. As ações sob sua responsabilidade incluem atendimento individual, em grupo e domiciliar, apoio matricial, discussões de casos, atendimento compartilhado e "construção conjunta de projetos terapêuticos e intervenções no território" [6, art. 2º, que inclui o art. 40-D no Anexo XXII da PRC nº 2/2017].
+- [ ] Contar com a **eMulti** vinculada à equipe, quando houver. As ações sob sua responsabilidade incluem atendimento individual, em grupo e domiciliar, apoio matricial, discussões de casos, atendimento compartilhado e "construção conjunta de projetos terapêuticos e intervenções no território" [3, Anexo XXII, art. 40-D, incluído pela Portaria 9.584/2025 (6, art. 2º)].
 - [ ] Lembrar que a Carteira de Serviços é nacional, mas "o gestor municipal poderá adequar (acrescentando, retirando ou reformulando) itens" conforme a realidade local [5, p. 8 e 10]. ⚠️ A CONFIRMAR – verificar se Jaboticatubas tem carteira de serviços própria.
 
 ### C. Primeira escuta: o que faz parte (CAB 28 vol. II, item 1.3)
@@ -85,7 +85,7 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 >
 > **Mais recente:** vol. II (© 2012; o vol. I é © 2011; os dois são 1ª ed., 1ª reimpr., 2013).
 
-> **Sobre o "NASF" citado na tabela (texto de 2013):** a norma federal vigente sobre equipes multiprofissionais da APS trata das **eMulti**. Elas estão hoje no Anexo XXII da Portaria de Consolidação nº 2/2017 (Capítulo II, Seção V), incluídas pela Portaria GM/MS nº 9.584/2025, que também revogou a Portaria GM/MS nº 635/2023 [6, arts. 2º e 5º]. A citação acima foi mantida como está na fonte.
+> **Sobre o "NASF" citado na tabela (texto de 2013):** as regras federais das equipes multiprofissionais da APS estão hoje nos arts. 40-A a 40-M do Anexo XXII da Portaria de Consolidação nº 2/2017 (Capítulo II, Seção V), que tratam das **eMulti** [3]. Esses artigos foram incluídos pela Portaria GM/MS nº 9.584/2025, que também revogou a Portaria GM/MS nº 635/2023 [6, arts. 2º e 5º]. Observação: o Anexo 1 do Anexo XXII (texto operacional da PNAB) ainda descreve o "Núcleo Ampliado de Saúde da Família e Atenção Básica (NASF-AB)" no item 3.4, sem nota de alteração no texto compilado [3]. A citação acima foi mantida como está na fonte.
 
 - [ ] Encarar a classificação de forma **dinâmica**: o grau de risco pode mudar com o usuário ainda na unidade ou depois de ter saído dela [1, p. 33; 2, p. 19].
 - [ ] Não olhar só o risco biológico. Condições de grande vulnerabilidade (riscos sociais ou subjetivos) podem exigir intervenção no mesmo dia, agendamento para data próxima ou projeto terapêutico singular em curto prazo, "mesmo com risco biológico baixo" [1, p. 33; 2, p. 17].
@@ -97,8 +97,8 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
   4. "Como você percebe que a equipe pode ajudar hoje?"
 - [ ] Pactuar em equipe os critérios e sinais de risco. Protocolos de urgência podem servir de referência, mas "necessariamente precisam ser ressignificados e ajustados" para a Atenção Básica [1, p. 33; 2, p. 17].
 - [ ] Usar o acolhimento como oportunidade de ofertar ou programar outros cuidados para pessoas vulneráveis que chegam com queixa simples, por exemplo quem está com puericultura ou citopatológico atrasado [1, p. 33; 2, p. 17].
-- [ ] Registrar no prontuário as informações do acolhimento com classificação de risco [3, Anexo, item 5, VI, a; 2, p. 18] e fazer as notificações compulsórias previstas [2, p. 18].
-- [ ] Definir o **desfecho** do acolhimento com classificação de risco. A PNAB lista [3, Anexo, item 5, VI, a]:
+- [ ] Registrar no prontuário as informações do acolhimento com classificação de risco [3, Anexo 1, item 5, VI, a; 2, p. 18] e fazer as notificações compulsórias previstas [2, p. 18].
+- [ ] Definir o **desfecho** do acolhimento com classificação de risco. A PNAB lista [3, Anexo 1, item 5, VI, a]:
   - consulta ou procedimento imediato;
   - consulta ou procedimento em horário disponível no mesmo dia;
   - agendamento de consulta ou procedimento em data futura, para usuário do território;
@@ -107,14 +107,14 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
   - orientação sobre territorialização e fluxos da RAS, indicando o serviço que deve ser procurado, quando a classificação não exigir atendimento no momento.
 
 ### E. O papel do enfermeiro
-Atribuições específicas do enfermeiro na PNAB relacionadas a este tema [3, Anexo, item 4.2.1]:
+Atribuições específicas do enfermeiro na PNAB relacionadas a este tema [3, Anexo 1, item 4.2.1]:
 - [ ] "Realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" (III).
 - [ ] "Realizar consulta de enfermagem, procedimentos, solicitar exames complementares, prescrever medicações conforme protocolos, diretrizes clínicas e terapêuticas, ou outras normativas técnicas estabelecidas pelo gestor federal, estadual, municipal ou do Distrito Federal, observadas as disposições legais da profissão" (II).
 - [ ] "Realizar atividades em grupo e encaminhar, quando necessário, usuários a outros serviços, conforme fluxo estabelecido pela rede local" (V).
 - [ ] "Supervisionar as ações do técnico/auxiliar de enfermagem e ACS" (VII).
 - [ ] "Implementar e manter atualizados rotinas, protocolos e fluxos relacionados a sua área de competência na UBS" (VIII).
 
-Atribuição comum a **todos** os membros da equipe: "Participar do acolhimento dos usuários, proporcionando atendimento humanizado, realizando classificação de risco, identificando as necessidades de intervenções de cuidado, responsabilizando-se pela continuidade da atenção e viabilizando o estabelecimento do vínculo" [3, Anexo, item 4.1, VI]. A nota de 2024 repete essa atribuição entre as que destaca para o atendimento de urgências na APS [4, item 5, "e"].
+Atribuição comum a **todos** os membros da equipe: "Participar do acolhimento dos usuários, proporcionando atendimento humanizado, realizando classificação de risco, identificando as necessidades de intervenções de cuidado, responsabilizando-se pela continuidade da atenção e viabilizando o estabelecimento do vínculo" [3, Anexo 1, item 4.1, VI]. A nota de 2024 repete essa atribuição entre as que destaca para o atendimento de urgências na APS [4, item 5, "e"].
 
 Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "considerando os protocolos locais ou aqueles recomendados pelo Ministério da Saúde"** [1, p. 26-27; 2, p. 22]:
 - usuária com atraso menstrual: avaliar a possibilidade de solicitar teste de gravidez;
@@ -125,35 +125,36 @@ Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "c
 > ⚠️ A CONFIRMAR – verificar protocolo municipal de Jaboticatubas. Os exemplos acima dependem de protocolo local que autorize a conduta do enfermeiro. Esta ficha não traz doses: a prescrição segue só o que estiver previsto em protocolo vigente.
 
 ## Pontos de atenção e quando encaminhar
-- O acolhimento **não deve se restringir a uma triagem para atendimento médico** [1, p. 22 e 39; 3, Anexo, item 5, VI, c].
+- O acolhimento **não deve se restringir a uma triagem para atendimento médico** [1, p. 22 e 39; 3, Anexo 1, item 5, VI, c].
 - Fila e cota de "consultas do dia" (senhas limitadas) por ordem de chegada costumam ser o contrário do princípio da equidade [1, p. 32; 2, p. 16].
 - Na AB não é necessário adotar limites rígidos de tempo para o atendimento após a primeira escuta, "a não ser em situações de alto risco, nas quais a intervenção imediata se faz necessária" [2, p. 16; 1, p. 33].
-- O processo de trabalho deve permitir que casos de urgência/emergência tenham prioridade, "independentemente do número de consultas agendadas no período". A UBS deve "prover atendimento adequado à situação e dar suporte até que os usuários sejam acolhidos em outros pontos de atenção da RAS" [3, Anexo, item 5, VI, a]. A nota de 2024 repete esse texto [4, item 4].
+- O processo de trabalho deve permitir que casos de urgência/emergência tenham prioridade, "independentemente do número de consultas agendadas no período". A UBS deve "prover atendimento adequado à situação e dar suporte até que os usuários sejam acolhidos em outros pontos de atenção da RAS" [3, Anexo 1, item 5, VI, a]. A nota de 2024 repete esse texto [4, item 4].
 - Na situação de **alto risco de vida** (vermelho), o atendimento é imediato e "obrigatoriamente com a presença do médico" [2, p. 19].
 - Se houver alto risco de vida, a prioridade é a preservação da vida; a vulnerabilidade é abordada no momento oportuno [1, p. 34; 2, p. 18].
 - Atenção a sinais não verbais e ao que está além da queixa referida, como cefaleia frequente que esconde violência doméstica [2, p. 18].
 - Discordâncias sobre a classificação entre quem escuta e quem atende devem virar tema de educação permanente, e não crítica [1, p. 31; 1, p. 46].
 - **Encaminhar quando:**
   - for emergência: a equipe deve "diagnosticar precocemente os casos graves, iniciar manobras de suporte básico de vida e acionar o serviço de remoção" [1, p. 44];
-  - o usuário precisar de outros recursos assistenciais: encaminhar a outro ponto de atenção da RAS "mediante contato prévio, respeitado o protocolo aplicável" [3, Anexo, item 5, VI, a];
+  - o usuário precisar de outros recursos assistenciais: encaminhar a outro ponto de atenção da RAS "mediante contato prévio, respeitado o protocolo aplicável" [3, Anexo 1, item 5, VI, a];
   - os fluxos de encaminhamento e remoção devem ser pactuados com a rede de urgência (Central de Regulação, SAMU, UPA/pronto-socorro) [1, p. 45-46]. ⚠️ PENDENTE – fluxo de Jaboticatubas não localizado;
   - mesmo quando a situação não é aguda e o usuário é de fora da área de abrangência, ele recebe orientação e "encaminhamento seguro com responsabilização" [1, p. 28, fluxograma].
 
 ## Referências
 1. BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. **Acolhimento à demanda espontânea**. Brasília: Ministério da Saúde, 2013. 1. ed., 1. reimpr. (Cadernos de Atenção Básica, n. 28, v. I). Itens 2.1-2.3 (p. 19-22); cap. 3 (p. 25-40); itens 4.1-4.3 (p. 43-46). Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/acolhimento_demanda_espontanea_cab28v1.pdf
 2. BRASIL. Ministério da Saúde. Secretaria de Atenção à Saúde. Departamento de Atenção Básica. **Acolhimento à demanda espontânea: queixas mais comuns na Atenção Básica**. Brasília: Ministério da Saúde, 2013. 1. ed., 1. reimpr. (Cadernos de Atenção Básica, n. 28, v. II). Cap. 1, itens 1.1-1.4 (p. 15-23). Disponível em: https://bvsms.saude.gov.br/bvs/publicacoes/acolhimento_demanda_espontanea_queixas_comuns_cab28v2.pdf
-3. BRASIL. Ministério da Saúde. **Portaria nº 2.436, de 21 de setembro de 2017**. Aprova a Política Nacional de Atenção Básica (PNAB). Anexo: itens 3.3 (Funcionamento), 4.1 (atribuições comuns), 4.2.1 (Enfermeiro) e 5 (Do processo de trabalho na Atenção Básica), incisos V, VI e X. Texto original consultado no Saúde Legis em 08/12/2026. Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html
-   - A PNAB está hoje consolidada no **Anexo XXII da Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017**, que é como o Ministério a cita na nota de 2024 [4] e na Portaria 9.584/2025 [6].
+3. BRASIL. Ministério da Saúde. **Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017**. Anexo XXII – Política Nacional de Atenção Básica (PNAB) (Origem: Portaria MS/GM nº 2.436/2017). Anexo 1 do Anexo XXII – "Política Nacional de Atenção Básica – Operacionalização": itens 3.3 (Funcionamento), 4.1 (atribuições comuns), 4.2.1 (Enfermeiro) e 5 (Do processo de trabalho na Atenção Básica), incisos V, VI e X; e Capítulo II, Seção V (eMulti), art. 40-D. Texto compilado do Saúde Legis, com notas de alteração até a Portaria GM/MS nº 12.236, de 25/09/2026; consultado em 09/12/2026 (arquivo fornecido pela autora). Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prc0002_03_10_2017.html
+   - **Texto de origem:** Portaria nº 2.436, de 21 de setembro de 2017, Anexo (mesma numeração de itens). Texto original consultado no Saúde Legis em 08/12/2026. Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/prt2436_22_09_2017.html
+   - **Conferência:** os trechos dos itens 3.3, 4.1 (VI), 4.2.1 e 5 (V, VI e X) citados nesta ficha têm, no texto compilado, a mesma redação do texto original de 2017 e não trazem nota de alteração ("Redação dada", "Incluído" ou "Revogado"). A única diferença de forma é a numeração da lista de desfechos do acolhimento ("1-" e "1-A." no compilado).
 4. BRASIL. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Apoio à Gestão da Atenção Primária. **Nota Informativa nº 6/2024-DGAPS/SAPS/MS**: diretrizes para a organização e processo de trabalho na Atenção Primária à Saúde. Brasília, 7 maio 2024. Processo SEI nº 25000.059114/2024-72; documento SEI nº 0040548155. Itens 3 (Processo de trabalho), 4 (Atendimento a urgência e emergência na APS) e 5 (Atribuições). Autenticidade conferível em: http://sei.saude.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 (código verificador 0040548155, código CRC A8CA986E).
-5. BRASIL. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. **Carteira de Serviços da Atenção Primária à Saúde (CaSAPS)**: versão profissionais de saúde e gestores. Brasília: Ministério da Saúde, 2020. 1. ed., versão eletrônica. "Sobre a Carteira de Serviços" (p. 8-10); itens 39 (p. 33), 85 e 86 (p. 45). Link oficial: ⚠️ PENDENTE (o endereço https://bvsms.saude.gov.br/bvs/publicacoes/carteira_servicos_atencao_primaria.pdf retornou 404 em 08/12/2026; o PDF foi fornecido pela autora).
+5. BRASIL. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. **Carteira de Serviços da Atenção Primária à Saúde (CaSAPS)**: versão profissionais de saúde e gestores. Brasília: Ministério da Saúde, 2020. 1. ed., versão eletrônica. "Sobre a Carteira de Serviços" (p. 8-10); itens 39 (p. 33), 85 e 86 (p. 45). Cópia consultada, hospedada pela Secretaria de Estado da Saúde de São Paulo (SES-SP): https://cdr.saude.sp.gov.br/wp-content/uploads/2022/09/casaps.pdf. Link oficial do Ministério da Saúde: ⚠️ PENDENTE (o endereço https://bvsms.saude.gov.br/bvs/publicacoes/carteira_servicos_atencao_primaria.pdf retornou 404 em 08/12/2026).
 6. BRASIL. Ministério da Saúde. **Portaria GM/MS nº 9.584, de 22 de dezembro de 2025**. Altera as Portarias de Consolidação GM/MS nºs 2, 5 e 6, de 28 de setembro de 2017, para instituir o Programa de Atenção Domiciliar à Pessoa Idosa (Padi) e definir critérios para o repasse de incentivo financeiro adicional à equipe Multiprofissional (eMulti), no âmbito da APS. Diário Oficial da União, Brasília, 23 dez. 2025, ed. 244, Seção 1, p. 297. Arts. 2º (inclui a Seção V, arts. 40-A a 40-M, no Anexo XXII da PRC nº 2/2017) e 5º (revoga a Portaria GM/MS nº 635/2023). Disponível em: https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.584-de-22-de-dezembro-de-2025-677630929
 
-> As páginas dos itens 1, 2 e 5 são as numeradas na publicação. A PNAB é citada por item do Anexo, porque a paginação muda conforme a impressão.
+> As páginas dos itens 1, 2 e 5 são as numeradas na publicação. A PNAB é citada por item do Anexo 1 do Anexo XXII, porque a paginação muda conforme a impressão.
 
 ## Pendências desta ficha
-- **PNAB – vigência parcialmente confirmada.** Em 2024, o Ministério ainda usava a PNAB (PRC nº 2/2017, Anexo XXII) como base [4]. A Portaria 9.584/2025 alterou o Anexo XXII só para incluir a seção das eMulti e substituir o Anexo 6 [6, arts. 2º e 4º], e não mexeu nos itens citados nesta ficha.
-  - ⚠️ PENDENTE – **texto compilado da PRC nº 2/2017 (Anexo XXII).** O arquivo recebido como "Portaria de Consolidação nº 2" é, na verdade, a **Portaria de Consolidação nº 4/2017** (sistemas e subsistemas do SUS) e não contém o Anexo XXII. Sem o texto compilado, não dá para confirmar se outra portaria entre 2017 e 2025 alterou a redação dos itens 3.3, 4.1, 4.2.1 e 5 citados aqui.
+- ✅ **PNAB – itens citados conferidos no texto compilado** da PRC nº 2/2017, Anexo XXII, com notas de alteração até 25/09/2026: a redação é a mesma de 2017, sem notas de alteração [3]. A Portaria 9.584/2025 já aparece incorporada ao texto compilado (arts. 40-A a 40-M) [3; 6].
+  - Atenção: o texto compilado só registra as alterações até a data em que foi atualizado. Conferir de novo se surgir portaria mais recente.
 - ⚠️ PENDENTE – **vigência do CAB 28 (vol. I e II) não confirmada.** A CaSAPS (2020) ainda o indica como leitura de referência [5, itens 39, 85 e 86], mas é preciso verificar se o Ministério publicou documento mais recente.
-- ⚠️ PENDENTE – **versão e link da CaSAPS.** A edição usada é a de 2020, que se apresenta como "documento-base com revisão regular" [5, p. 9]. Falta confirmar se existe versão mais nova e localizar o link oficial atual.
+- ⚠️ PENDENTE – **versão e link da CaSAPS.** A edição usada é a de 2020, que se apresenta como "documento-base com revisão regular" [5, p. 9]. Falta confirmar se existe versão mais nova e localizar o link oficial atual do Ministério da Saúde. Por enquanto, a ficha cita a cópia hospedada pela SES-SP [5].
 - ⚠️ PENDENTE – fonte não localizada: **protocolo municipal de acolhimento/classificação de risco de Jaboticatubas** (e da SMSA-BH como referência provisória).
 - ⚠️ PENDENTE – fonte não localizada: **resoluções ou pareceres do COFEN/COREN-MG** sobre a classificação de risco pelo enfermeiro na APS.
