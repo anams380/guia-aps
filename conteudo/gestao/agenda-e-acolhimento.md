@@ -9,11 +9,11 @@
 ## ⚡ Na prática (em 1 minuto)
 1. Acolha durante todo o horário de funcionamento da UBS, inclusive quem não é da área de abrangência [3, Anexo 1, itens 3.3 e 5, VI].
 2. Faça a escuta em espaço reservado e avalie risco **e** vulnerabilidade, não só o risco biológico [1, p. 32-33; 2, p. 16-17].
-3. Classifique pelas cores do CAB 28: vermelho = imediato, "obrigatoriamente com a presença do médico"; amarelo = prioritário; verde = no dia; azul = não agudo (orientar, adiantar ações de protocolo ou agendar) [2, p. 19].
+3. Use o protocolo de classificação adotado pelo município (⚠️ A CONFIRMAR – Jaboticatubas): a PNAB fala em classificação de risco "de acordo com protocolos estabelecidos" [3, Anexo 1, item 4.2.1, III]. Como referência do Ministério da Saúde, o CAB 28 propõe: vermelho = imediato, "obrigatoriamente com a presença do médico"; amarelo = prioritário; verde = no dia; azul = não agudo (orientar, adiantar ações de protocolo ou agendar) [2, p. 19].
 4. Urgência/emergência tem prioridade, "independentemente do número de consultas agendadas no período" [3, Anexo 1, item 5, VI, a; 4, item 4].
-5. Acolhimento não é triagem para o médico nem sinônimo de classificação de risco; sem sinais de alerta, o enfermeiro pode fazer o atendimento completo conforme seu escopo e os protocolos [1, p. 22; 7, itens II, f, e III].
-6. Organize a agenda com espaço para ações programadas, para agudos e para retornos, sem dividi-la de forma "estanque" por grupos [1, p. 35-36; 3, Anexo 1, item 5, X].
-7. Evite fila e cota de "consultas do dia" (senhas limitadas) por ordem de chegada [1, p. 32; 2, p. 16].
+5. No caso grave, a equipe deve "diagnosticar precocemente os casos graves, iniciar manobras de suporte básico de vida e acionar o serviço de remoção", conforme o fluxo pactuado com a rede de urgência [1, p. 44-46]. ⚠️ PENDENTE – fluxo de Jaboticatubas não localizado.
+6. Acolhimento não é triagem para o médico nem sinônimo de classificação de risco; sem sinais de alerta, o enfermeiro pode fazer o atendimento completo conforme seu escopo e os protocolos [1, p. 22; 7, itens II, f, e III].
+7. Organize a agenda com espaço para ações programadas, para agudos e para retornos, sem dividi-la de forma "estanque" por grupos, e evite fila e cota de "consultas do dia" (senhas limitadas) por ordem de chegada [1, p. 32 e 35-36; 2, p. 16; 3, Anexo 1, item 5, X].
 8. Registre o acolhimento no prontuário e defina o desfecho de cada caso [3, Anexo 1, item 5, VI, a].
 
 ## Resumo
