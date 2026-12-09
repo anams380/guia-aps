@@ -6,6 +6,16 @@
 
 > Só a autora muda o status para "revisado".
 
+## ⚡ Na prática (em 1 minuto)
+1. Acolha durante todo o horário de funcionamento da UBS, inclusive quem não é da área de abrangência [3, Anexo 1, itens 3.3 e 5, VI].
+2. Faça a escuta em espaço reservado e avalie risco **e** vulnerabilidade, não só o risco biológico [1, p. 32-33; 2, p. 16-17].
+3. Classifique pelas cores do CAB 28: vermelho = imediato, "obrigatoriamente com a presença do médico"; amarelo = prioritário; verde = no dia; azul = não agudo (orientar, adiantar ações de protocolo ou agendar) [2, p. 19].
+4. Urgência/emergência tem prioridade, "independentemente do número de consultas agendadas no período" [3, Anexo 1, item 5, VI, a; 4, item 4].
+5. Acolhimento não é triagem para o médico nem sinônimo de classificação de risco; sem sinais de alerta, o enfermeiro pode fazer o atendimento completo conforme seu escopo e os protocolos [1, p. 22; 7, itens II, f, e III].
+6. Organize a agenda com espaço para ações programadas, para agudos e para retornos, sem dividi-la de forma "estanque" por grupos [1, p. 35-36; 3, Anexo 1, item 5, X].
+7. Evite fila e cota de "consultas do dia" (senhas limitadas) por ordem de chegada [1, p. 32; 2, p. 16].
+8. Registre o acolhimento no prontuário e defina o desfecho de cada caso [3, Anexo 1, item 5, VI, a].
+
 ## Resumo
 O acolhimento é uma prática presente em todas as relações de cuidado. Ele não se reduz a uma etapa, a um lugar ou a um único profissional, e deve acontecer durante todo o horário de funcionamento da UBS [1, p. 19 e 25; 3, Anexo 1, item 5, VI].
 Na demanda espontânea, a escuta qualificada com avaliação de risco e vulnerabilidade define o tipo de oferta de cuidado e o tempo em que ela deve ocorrer [1, p. 32-34; 2, p. 16-19].
@@ -77,6 +87,9 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 | 🟡 Amarelo | **Aguda – Atendimento prioritário (risco moderado)** | "necessita de intervenção breve da equipe, podendo ser ofertada inicialmente medidas de conforto pela enfermagem até a nova avaliação do profissional mais indicado para o caso. Influencia na ordem de atendimento. Ex.: Crise asmática leve e moderada, febre sem complicação, gestante com dor abdominal, usuários com suspeita de doenças transmissíveis, pessoas com ansiedade significativa, infecções orofaciais disseminadas, hemorragias bucais espontâneas ou decorrentes de trauma, suspeita de violência." |
 | 🟢 Verde | **Aguda – Atendimento no dia (risco baixo ou ausência de risco com vulnerabilidade importante)** | "situação que precisa ser manejada no mesmo dia pela equipe levando em conta a estratificação de risco biológico e a vulnerabilidade psicossocial. O manejo poderá ser feito pelo enfermeiro e/ou médico e/ou odontólogo ou profissionais do Núcleo de Apoio à Saúde da Família (NASF) dependendo da situação e dos protocolos locais. Ex.: disúria, tosse sem sinais de risco, dor lombar leve, renovação de medicamento de uso contínuo, conflito familiar, usuário que não conseguirá acessar o serviço em outro momento." |
 
+<details>
+<summary>📚 Fontes divergentes (regra 7): CAB 28 vol. I × vol. II (clique para abrir)</summary>
+
 > **Fontes divergentes (regra 7):** o vol. I [1, p. 34] traz a mesma classificação, com estas diferenças:
 > - na situação não aguda, não cita "imunização" nem a observação sobre o tempo para o agendamento;
 > - o título é "Situação aguda" (o vol. II diz "Situação aguda ou crônica agudizada");
@@ -84,6 +97,8 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 > - no atendimento no dia, o manejo é "pelo enfermeiro e/ou médico e/ou odontólogo" (sem citar o NASF), e o exemplo é "renovação de medicamento de uso contínuo que já terminou".
 >
 > **Mais recente:** vol. II (© 2012; o vol. I é © 2011; os dois são 1ª ed., 1ª reimpr., 2013).
+
+</details>
 
 > **Sobre o "NASF" citado na tabela (texto de 2013):** as regras federais das equipes multiprofissionais da APS estão hoje nos arts. 40-A a 40-M do Anexo XXII da Portaria de Consolidação nº 2/2017 (Capítulo II, Seção V), que tratam das **eMulti** [3]. Esses artigos foram incluídos pela Portaria GM/MS nº 9.584/2025, que também revogou a Portaria GM/MS nº 635/2023 [6, arts. 2º e 5º]. Observação: o Anexo 1 do Anexo XXII (texto operacional da PNAB) ainda descreve o "Núcleo Ampliado de Saúde da Família e Atenção Básica (NASF-AB)" no item 3.4, sem nota de alteração no texto compilado [3]. A citação acima foi mantida como está na fonte.
 
@@ -118,6 +133,11 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 > - "Para garantir a segurança do paciente e do profissional responsável pela classificação, deverá ser observado o tempo médio de 04 (quatro) minutos por classificação de risco, com limite de até 15 (quinze) classificações por hora" [9, art. 1º, § 2º];
 > - "O Enfermeiro durante a atividade de Classificação de Risco não deverá exercer outras atividades concomitantemente" [9, art. 2º];
 > - o procedimento "deve ser executado no contexto do Processo de Enfermagem, atendendo-se as determinações da Resolução Cofen nº 358/2009 e aos princípios da Política Nacional de Humanização do SUS" [9, art. 3º]. Atualização: a Resolução COFEN nº 358/2009, citada nesse artigo, foi revogada pela Resolução COFEN nº 736/2024 ("Esta Resolução entra em vigor na data de sua publicação, revogando-se as disposições contrárias, em especial, a Resolução Cofen nº 358/2009" [10, art. 14]). **Hoje, o Processo de Enfermagem é regido pela Resolução COFEN nº 736/2024** [10].
+>
+> **Âmbito da Resolução 661/2021 (conferido em 09/12/2026):** no texto da resolução publicado no site do COFEN [9], nem a ementa nem o art. 1º restringem a classificação de risco a "Serviços de Urgência", e o texto não menciona a APS. O art. 1º diz apenas: "No âmbito da Equipe de Enfermagem, a classificação de Risco e priorização da assistência é privativa do Enfermeiro, observadas as disposições legais da profissão" [9, art. 1º]. ⚠️ PENDENTE – conferir também o texto publicado no DOU (anexo da página do COFEN), que não foi lido.
+
+<details>
+<summary>📚 Fontes divergentes (regra 7): classificação de risco no acesso à APS – CAB 28 × SMSA-BH × COFEN (clique para abrir)</summary>
 
 > **Fontes divergentes (regra 7) – classificação de risco no acesso à APS:**
 > - **CAB 28 (MS, 2013):** propõe uma "classificação geral dos casos de demanda espontânea" com cores (azul, vermelho, amarelo, verde) para organizar o tipo e o tempo do atendimento depois da escuta. Ao mesmo tempo, diz que protocolos de urgência "necessariamente precisam ser ressignificados e ajustados" para a AB e que o acolhimento não deve se reduzir a triagem [1, p. 22, 33-34; 2, p. 17-19].
@@ -125,6 +145,8 @@ O CAB 28 apresenta estas possibilidades como **oferta** a ser adaptada à realid
 > - **Parecer COFEN nº 4/2024:** "na APS, não se recomenda a classificação de risco como forma de acesso ao serviço" [7, item III].
 >
 > **Mais recente:** Parecer COFEN nº 4/2024 (15/10/2024). Observações: (1) é um parecer de câmara técnica do COFEN, e não norma do Ministério da Saúde; (2) a PNAB vigente continua listando entre as atribuições do enfermeiro "realizar e/ou supervisionar acolhimento com escuta qualificada e classificação de risco, de acordo com protocolos estabelecidos" [3, Anexo 1, item 4.2.1, III]. ⚠️ A CONFIRMAR – como o município de Jaboticatubas organiza o acesso.
+
+</details>
 
 ### E. O papel do enfermeiro
 Atribuições específicas do enfermeiro na PNAB relacionadas a este tema [3, Anexo 1, item 4.2.1]:
@@ -145,12 +167,16 @@ Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "c
 - usuária com atraso menstrual: avaliar a possibilidade de solicitar teste de gravidez;
 - tosse sem sinais de gravidade: avaliar a possibilidade de solicitar exame de escarro. O vol. II diz "há mais de três semanas" [2, p. 22]; o vol. I diz "há seis semanas" [1, p. 26]. A fonte mais recente é o vol. II;
 - criança com diarreia leve sem sinal de risco: oferecer sais para reidratação oral e orientar sobre cuidados e sinais de risco [1, p. 27];
-- criança com febre e dispneia leve: antitérmico ou compressa fria pelo enfermeiro antes da avaliação médica, "combinando previamente" [1, p. 33].
+- criança com febre e dispneia leve: antitérmico ou compressa fria pelo enfermeiro antes da avaliação médica, "combinando previamente" [1, p. 33]. ⚠️ conferir com protocolo atualizado (módulo puericultura).
 
 > ⚠️ A CONFIRMAR – verificar protocolo municipal de Jaboticatubas. Os exemplos acima dependem de protocolo local que autorize a conduta do enfermeiro. Esta ficha não traz doses: a prescrição segue só o que estiver previsto em protocolo vigente.
 
 ### F. Referência provisória: Belo Horizonte (SMSA-BH, 2014)
 > ⚠️ A CONFIRMAR – verificar protocolo municipal de Jaboticatubas. Todo este bloco vem de documento de Belo Horizonte, usado só como referência provisória [8].
+
+<details>
+<summary>🏙️ Ver o conteúdo do documento da SMSA-BH (clique para abrir)</summary>
+
 
 - [ ] Diretrizes da SMSA-BH para a demanda espontânea [8, p. 11]:
   - "Avaliar todos os usuários com queixa clínica durante todo o período de funcionamento da unidade, independente de pertencerem à área adscrita do centro de saúde e da presença ou não de médico na unidade."
@@ -167,7 +193,14 @@ Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "c
 - [ ] Atribuições do enfermeiro na demanda espontânea em BH [8, p. 14]: "Acolher e avaliar o risco dos usuários com queixa clínica considerando vulnerabilidades e necessidades de atendimento oportuno; reavaliar o risco dos usuários caso apresentem piora clínica; realizar gestão da sala de espera e do fluxo do usuário pós-classificação; realizar atendimento clínico conforme protocolos institucionais e fluxos estabelecidos; resolver casos com queixas não-clínicas de acordo com suas competências; [...] referenciar usuários que necessitam de atendimento médico para outros pontos de atenção da rede caso os mesmos não possam ser atendidos no centro de saúde."
 - [ ] Público prioritário (maiores de 60 anos, gestantes e lactantes, crianças menores de 2 anos e pessoas com deficiência ou mobilidade reduzida): "são condições que não modificam a prioridade clínica", mas são atendidas de forma preferencial entre os de mesma prioridade clínica [8, p. 28].
 
+<details>
+<summary>📚 Fontes divergentes (regra 7): limite de atendimentos – SMSA-BH × CAB 28 × COFEN (clique para abrir)</summary>
+
 > **Fontes divergentes (regra 7) – limite de atendimentos:** o documento de BH admite que, "em dias de pico de demanda [...], pode ser necessário pactuar um limite para o atendimento" (número de consultas médicas) [8, p. 12-13]. O CAB 28 diz que cota de "consultas do dia" (senhas limitadas) costuma ser o contrário da equidade [1, p. 32], e o Parecer COFEN nº 4/2024 diz que todo usuário deve ser acolhido "independentemente da área de abrangência ou limitação de número de vagas" [7, item III]. **Mais recente:** Parecer COFEN nº 4/2024.
+
+</details>
+
+</details>
 
 ## Pontos de atenção e quando encaminhar
 - O acolhimento **não deve se restringir a uma triagem para atendimento médico** [1, p. 22 e 39; 3, Anexo 1, item 5, VI, c].
@@ -193,9 +226,12 @@ Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "c
 4. BRASIL. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Apoio à Gestão da Atenção Primária. **Nota Informativa nº 6/2024-DGAPS/SAPS/MS**: diretrizes para a organização e processo de trabalho na Atenção Primária à Saúde. Brasília, 7 maio 2024. Processo SEI nº 25000.059114/2024-72; documento SEI nº 0040548155. Itens 3 (Processo de trabalho), 4 (Atendimento a urgência e emergência na APS) e 5 (Atribuições). Autenticidade conferível em: http://sei.saude.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 (código verificador 0040548155, código CRC A8CA986E).
 5. BRASIL. Ministério da Saúde. Secretaria de Atenção Primária à Saúde. Departamento de Saúde da Família. **Carteira de Serviços da Atenção Primária à Saúde (CaSAPS)**: versão profissionais de saúde e gestores. Brasília: Ministério da Saúde, 2020. 1. ed., versão eletrônica. "Sobre a Carteira de Serviços" (p. 8-10); itens 39 (p. 33), 85 e 86 (p. 45). Cópia consultada, hospedada pela Secretaria de Estado da Saúde de São Paulo (SES-SP): https://cdr.saude.sp.gov.br/wp-content/uploads/2022/09/casaps.pdf. Link oficial do Ministério da Saúde: ⚠️ PENDENTE (o endereço https://bvsms.saude.gov.br/bvs/publicacoes/carteira_servicos_atencao_primaria.pdf retornou 404 em 08/12/2026).
 6. BRASIL. Ministério da Saúde. **Portaria GM/MS nº 9.584, de 22 de dezembro de 2025**. Altera as Portarias de Consolidação GM/MS nºs 2, 5 e 6, de 28 de setembro de 2017, para instituir o Programa de Atenção Domiciliar à Pessoa Idosa (Padi) e definir critérios para o repasse de incentivo financeiro adicional à equipe Multiprofissional (eMulti), no âmbito da APS. Diário Oficial da União, Brasília, 23 dez. 2025, ed. 244, Seção 1, p. 297. Arts. 2º (inclui a Seção V, arts. 40-A a 40-M, no Anexo XXII da PRC nº 2/2017) e 5º (revoga a Portaria GM/MS nº 635/2023). Disponível em: https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-9.584-de-22-de-dezembro-de-2025-677630929
+   - **Texto consultado:** cópia da publicação do DOU hospedada pelo Conselho de Secretarias Municipais de Saúde do Estado de São Paulo (COSEMS-SP). ⚠️ PENDENTE – link da cópia do COSEMS-SP.
 7. CONSELHO FEDERAL DE ENFERMAGEM (COFEN). Câmara Técnica de Enfermagem em Atenção Primária à Saúde (CTEAPS). **Parecer nº 4/2024/COFEN/CAMTEC/CTEAPS**: esclarecimento sobre acolhimento e classificação de risco na APS. Brasília, 15 out. 2024. Processo nº 00196.002674/2024-84; documento SEI nº 0431426. Itens II (Fundamentação e análise) e III (Análise conclusiva). Autenticidade conferível em: https://sei.cofen.gov.br/sei/controlador_externo.php?acao=documento_conferir&id_orgao_acesso_externo=0 (código verificador 0431426, código CRC 59278EEA). Link oficial: https://cofen.gov.br/wp-content/uploads/2025/02/Parecer-no-4-2024-COFEN-CAMTEC-CTEAP.pdf. Observação: o Parecer cita a Resolução COFEN nº 423/2012, revogada pela Resolução COFEN nº 661/2021 [9, art. 5º].
 8. BELO HORIZONTE. Secretaria Municipal de Saúde (SMSA/PBH). **Demanda espontânea na Atenção Primária à Saúde em Belo Horizonte**: recomendações para organização do processo de trabalho no nível local. Belo Horizonte: SMSA, 2014. Itens 3 (p. 8-10), 4 (p. 10-11), 5.2 e 5.3 (p. 12-14), 6 (p. 23-27) e 7.2 (p. 28). Link oficial: https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/saude/2018/documentos/documento-demanda-espontanea.pdf. ⚠️ A CONFIRMAR – referência provisória; verificar protocolo municipal de Jaboticatubas.
-9. CONSELHO FEDERAL DE ENFERMAGEM (COFEN). **Resolução COFEN nº 661/2021**: atualiza e normatiza, no âmbito do Sistema Cofen/Conselhos Regionais de Enfermagem, a participação da Equipe de Enfermagem na atividade de Classificação de Risco. Brasília, 9 mar. 2021. Arts. 1º (caput, §§ 1º e 2º), 2º, 3º e 5º (revoga a Resolução COFEN nº 423/2012). Link oficial: https://www.cofen.gov.br/resolucao-cofen-no-661-2021
+9. CONSELHO FEDERAL DE ENFERMAGEM (COFEN). **Resolução COFEN nº 661/2021**: atualiza e normatiza, no âmbito do Sistema Cofen/Conselhos Regionais de Enfermagem, a participação da Equipe de Enfermagem na atividade de Classificação de Risco. Brasília, 9 mar. 2021. Arts. 1º (caput, §§ 1º e 2º), 2º, 3º e 5º (revoga a Resolução COFEN nº 423/2012). Link oficial: https://www.cofen.gov.br/resolucao-cofen-no-661-2021/
+   - **Texto consultado:** página da resolução no site do COFEN (data na página: 11/03/2021), salva em 09/12/2026 (arquivo fornecido pela autora).
+   - **Publicação no DOU** (anexo da mesma página, ainda não conferido): https://www.cofen.gov.br/wp-content/uploads/2021/03/Resolucao-661-2021.pdf
 10. CONSELHO FEDERAL DE ENFERMAGEM (COFEN). **Resolução COFEN nº 736, de 17 de janeiro de 2024**: dispõe sobre a implementação do Processo de Enfermagem em todo contexto socioambiental onde ocorre o cuidado de enfermagem. Diário Oficial da União, Seção 1, nº 16, 23 jan. 2024. Art. 14 (revoga a Resolução COFEN nº 358/2009). Link oficial: https://cofen.gov.br/wp-content/uploads/2024/01/Resolucao-736-2024.pdf
 
 > As páginas dos itens 1, 2, 5 e 8 são as numeradas na publicação. A PNAB é citada por item do Anexo 1 do Anexo XXII, porque a paginação muda conforme a impressão.
@@ -205,5 +241,7 @@ Exemplos do CAB 28 de resolutividade do enfermeiro que faz a escuta, **sempre "c
   - Atenção: o texto compilado só registra as alterações até a data em que foi atualizado. Conferir de novo se surgir portaria mais recente.
 - **CAB 28 (vol. I e II):** segundo a autora, não há documento do Ministério da Saúde que o substitua, e a Nota Informativa nº 6/2024 [4] é o complemento mais recente. A CaSAPS (2020) ainda o indica como leitura de referência [5, itens 39, 85 e 86].
 - **CaSAPS:** segundo a autora, a edição de 2020 é a versão nacional mais recente. ⚠️ PENDENTE – **link oficial do Ministério da Saúde**; por enquanto, a ficha cita a cópia hospedada pela SES-SP [5].
+- ⚠️ PENDENTE – **Resolução COFEN nº 661/2021:** o texto do site do COFEN foi conferido (o art. 1º não restringe a classificação de risco a serviços de urgência). Falta conferir o texto publicado no DOU [9].
+- ⚠️ PENDENTE – **Portaria GM/MS nº 9.584/2025:** link da cópia do DOU hospedada pelo COSEMS-SP [6].
 - ⚠️ PENDENTE – **COREN-MG:** nenhum parecer do COREN-MG sobre o tema foi localizado.
 - ⚠️ PENDENTE – fonte não localizada: **protocolo municipal de acolhimento/classificação de risco de Jaboticatubas**. Enquanto isso, a ficha usa o documento da SMSA-BH (2014) como referência provisória [8].
